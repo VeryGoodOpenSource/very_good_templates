@@ -1,5 +1,5 @@
 name: {{project_name.snakeCase()}}
-description: {{{description}}}
+description: {{{pubspec_description}}}
 version: 1.0.0+1
 {{^publishable}}publish_to: none{{/publishable}}{{#workspace}}
 resolution: workspace{{/workspace}}
@@ -10,24 +10,24 @@ environment:
 
 dependencies:
   audioplayers: ^6.8.1
-  bloc: ^9.2.1
+  bloc: ^9.2.2
   equatable: ^3.0.0
   flame: ^1.38.2
   flame_audio: ^2.12.2
   flame_behaviors: ^1.4.0
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.1.2
   flutter_localizations:
     sdk: flutter
   google_fonts: ^9.0.0
   intl: ^0.20.2
-  material_ui: ^1.11.1
+  material_ui: ^1.12.0
 
 dev_dependencies:
-  bloc_lint: ^0.4.3
-  bloc_test: ^10.0.0
-  bloc_tools: ^0.1.0-dev.25
+  bloc_lint: ^0.4.4
+  bloc_test: ^10.0.1
+  bloc_tools: ^0.1.0-dev.26
   flame_test: ^2.3.1
   flutter_test:
     sdk: flutter
