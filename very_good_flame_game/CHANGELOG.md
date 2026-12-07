@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.1](https://github.com/VeryGoodOpenSource/very_good_templates/compare/very_good_flame_game-v1.9.0...very_good_flame_game-v1.9.1) (2026-12-07)
+
+
+### Miscellaneous Chores
+
+* tighten template dependencies ([#696](https://github.com/VeryGoodOpenSource/very_good_templates/issues/696)) ([7dbc6e8](https://github.com/VeryGoodOpenSource/very_good_templates/commit/7dbc6e89d07c4e863736492457a6fa576821e0ed))
+
 ## [1.9.0](https://github.com/VeryGoodOpenSource/very_good_templates/compare/very_good_flame_game-v1.8.1...very_good_flame_game-v1.9.0) (2026-12-01)
 
 
