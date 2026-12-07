@@ -10,7 +10,7 @@ environment:
 
 dependencies:
   audioplayers: ^6.8.1
-  bloc: ^9.2.2
+  bloc: ^9.2.3
   equatable: ^3.0.0
   flame: ^1.38.2
   flame_audio: ^2.12.2
@@ -25,8 +25,8 @@ dependencies:
   material_ui: ^1.12.0
 
 dev_dependencies:
-  bloc_lint: ^0.4.4
-  bloc_test: ^10.0.1
+  bloc_lint: ^0.4.5
+  bloc_test: ^10.0.2
   bloc_tools: ^0.1.0-dev.26
   flame_test: ^2.3.1
   flutter_test:

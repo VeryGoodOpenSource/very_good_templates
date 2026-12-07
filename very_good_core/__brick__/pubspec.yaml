@@ -9,7 +9,7 @@ environment:
   flutter: ^3.50.0
 
 dependencies:
-  bloc: ^9.2.2
+  bloc: ^9.2.3
   flutter:
     sdk: flutter
   flutter_bloc: ^9.1.2
@@ -19,8 +19,8 @@ dependencies:
   material_ui: ^1.12.0
 
 dev_dependencies:
-  bloc_lint: ^0.4.4
-  bloc_test: ^10.0.1
+  bloc_lint: ^0.4.5
+  bloc_test: ^10.0.2
   bloc_tools: ^0.1.0-dev.26
   flutter_test:
     sdk: flutter
