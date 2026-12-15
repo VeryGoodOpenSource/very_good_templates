@@ -17,17 +17,17 @@ dependencies:
   flame_behaviors: ^1.4.0
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.2
+  flutter_bloc: ^9.1.3
   flutter_localizations:
     sdk: flutter
   google_fonts: ^9.0.0
   intl: ^0.20.2
-  material_ui: ^1.12.0
+  material_ui: ^1.14.0
 
 dev_dependencies:
   bloc_lint: ^0.4.5
   bloc_test: ^10.0.2
-  bloc_tools: ^0.1.0-dev.26
+  bloc_tools: ^0.1.0-dev.27
   flame_test: ^2.3.1
   flutter_test:
     sdk: flutter
