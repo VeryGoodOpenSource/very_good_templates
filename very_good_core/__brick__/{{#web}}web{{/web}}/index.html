@@ -33,6 +33,65 @@
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
+  <!--
+    A lightweight loading indicator shown until Flutter renders its first
+    frame. It uses only inline styles so it works on any static host, including
+    self-contained builds that can't reach a CDN. The `flutter-first-frame`
+    listener below removes it once the app is ready.
+  -->
+  <style>
+    .loading {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #ffffff;
+    }
+
+    .loading__spinner {
+      width: 48px;
+      height: 48px;
+      border: 4px solid rgba(0, 0, 0, 0.1);
+      border-top-color: #000000;
+      border-radius: 50%;
+      animation: loading-spin 1s linear infinite;
+    }
+
+    @keyframes loading-spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .loading {
+        background-color: #000000;
+      }
+
+      .loading__spinner {
+        border-color: rgba(255, 255, 255, 0.1);
+        border-top-color: #ffffff;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .loading__spinner {
+        animation: none;
+      }
+    }
+  </style>
+  <div class="loading" id="loading">
+    <div class="loading__spinner"></div>
+  </div>
+  <script>
+    window.addEventListener("flutter-first-frame", function () {
+      var loading = document.getElementById("loading");
+      if (loading) {
+        loading.remove();
+      }
+    });
+  </script>
   <script>
     {{=<% %>=}}{{flutter_bootstrap_js}}<%={{ }}=%>
   </script>

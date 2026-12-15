@@ -71,6 +71,51 @@ To learn more, visit https://bloclibrary.dev/lint/
 
 ---
 
+## Building for the Web 🌐
+
+{{project_name.titleCase()}} can be deployed to any static host. A lightweight
+loading indicator is shown in `web/index.html` until Flutter renders its first
+frame, so users don't see a blank page while the app starts.
+
+The options below help a web build run wherever it is served:
+
+### Serving from a path
+
+If your app is served from a path other than the root of the domain (for
+example `https://example.com/{{project_name.snakeCase()}}/`), set the base href
+to that path when building:
+
+```sh
+flutter build web --base-href "/{{project_name.snakeCase()}}/"
+```
+
+The value must start and end with a slash `/`.
+
+### Creating a self-contained build
+
+By default Flutter loads `CanvasKit` and other resources from Google's CDN. If
+your host can't reach that CDN, or you want a build that serves everything from
+your own domain, opt out of the CDN:
+
+```sh
+flutter build web --no-web-resources-cdn
+```
+
+### Choosing a service worker strategy
+
+Some static hosts don't allow service workers. Use `--pwa-strategy` to control
+how the service worker is registered, or disable it entirely:
+
+```sh
+# Disable the service worker.
+flutter build web --pwa-strategy none
+```
+
+See the [Flutter web build documentation][flutter_build_web_link] for the full
+list of options.
+
+---
+
 ## Working with Translations 🌐
 
 This project follows the [official internationalization guide for Flutter][internationalization_link] using [ARB files][arb_documentation_link] for translations.
@@ -161,6 +206,7 @@ flutter gen-l10n --arb-dir="lib/l10n/arb"
 Alternatively, run `flutter run` and code generation will take place automatically.
 
 [coverage_badge]: coverage_badge.svg
+[flutter_build_web_link]: https://docs.flutter.dev/platform-integration/web/building
 [internationalization_link]: https://docs.flutter.dev/ui/internationalization
 [arb_documentation_link]: https://github.com/google/app-resource-bundle
 [license_badge]: https://img.shields.io/badge/license-MIT-blue.svg
