@@ -8,6 +8,8 @@ This website is built using [Docusaurus 2](https://docusaurus.io/), a modern sta
 $ npm install
 ```
 
+The included `.npmrc` sets `min-release-age=1`, so npm only installs package versions that were published at least one day ago. This setting needs npm 11.10.0 or later, which ships with Node.js 24 and later. Older npm versions ignore it.
+
 ### 🧑‍💻 Local Development
 
 ```
