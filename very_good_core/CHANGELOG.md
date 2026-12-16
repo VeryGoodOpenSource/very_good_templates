@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.9.0](https://github.com/VeryGoodOpenSource/very_good_templates/compare/very_good_core-v1.8.0...very_good_core-v1.9.0) (2026-12-16)
+
+
+### Features
+
+* **very_good_core:** make web app ready for any static host ([#706](https://github.com/VeryGoodOpenSource/very_good_templates/issues/706)) ([ef3f8ee](https://github.com/VeryGoodOpenSource/very_good_templates/commit/ef3f8ee37c9c65f12aba3903833f06267b9dcead))
+
+
+### Miscellaneous Chores
+
+* tighten template dependencies ([#696](https://github.com/VeryGoodOpenSource/very_good_templates/issues/696)) ([7dbc6e8](https://github.com/VeryGoodOpenSource/very_good_templates/commit/7dbc6e89d07c4e863736492457a6fa576821e0ed))
+* tighten template dependencies ([#700](https://github.com/VeryGoodOpenSource/very_good_templates/issues/700)) ([c6a5242](https://github.com/VeryGoodOpenSource/very_good_templates/commit/c6a524210813e827b1c222c19270de11f47500d4))
+
 ## [1.8.0](https://github.com/VeryGoodOpenSource/very_good_templates/compare/very_good_core-v1.7.0...very_good_core-v1.8.0) (2026-12-01)
 
 
