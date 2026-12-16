@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.1](https://github.com/VeryGoodOpenSource/very_good_templates/compare/very_good_docs_site-v1.3.0...very_good_docs_site-v1.3.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **very_good_docs_site:** only install npm packages at least a day old ([#707](https://github.com/VeryGoodOpenSource/very_good_templates/issues/707)) ([0ee7286](https://github.com/VeryGoodOpenSource/very_good_templates/commit/0ee72864f48bb7e74eec2b43d1faa8d50cd29ee0))
+
 ## [1.3.0](https://github.com/VeryGoodOpenSource/very_good_templates/compare/very_good_docs_site-v1.2.0...very_good_docs_site-v1.3.0) (2026-12-01)
 
 
