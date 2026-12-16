@@ -71,6 +71,8 @@ To learn more, visit https://bloclibrary.dev/lint/
 
 ---
 
+{{#web}}
+
 ## Building for the Web 🌐
 
 {{project_name.titleCase()}} can be deployed to any static host. A lightweight
@@ -101,20 +103,12 @@ your own domain, opt out of the CDN:
 flutter build web --no-web-resources-cdn
 ```
 
-### Choosing a service worker strategy
-
-Some static hosts don't allow service workers. Use `--pwa-strategy` to control
-how the service worker is registered, or disable it entirely:
-
-```sh
-# Disable the service worker.
-flutter build web --pwa-strategy none
-```
-
 See the [Flutter web build documentation][flutter_build_web_link] for the full
 list of options.
 
 ---
+
+{{/web}}
 
 ## Working with Translations 🌐
 
