@@ -1,3 +1,4 @@
 # Specific people's names and/or usernames:
 felangel # Creator and maintainer of Mason and the Bloc library.
 luan # Maintainer of the Flutter `audioplayers` plugin.
+subosito # Author of the `flutter-action` GitHub Action.
