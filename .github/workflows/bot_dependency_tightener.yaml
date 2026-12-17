@@ -15,7 +15,7 @@ jobs:
       # Flutter (which includes Dart) is required to check that tightened
       # dependencies still resolve. Keep in sync with the brick workflows.
       - name: 🐦 Setup Flutter
-        uses: subosito/flutter-action@v2.23.0
+        uses: subosito/flutter-action@v2.24.0
         with:
           cache: true
           flutter-version: "3.50.x"
