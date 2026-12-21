@@ -75,6 +75,8 @@ jobs:
           very_good test -r --coverage --test-randomize-ordering-seed random --exclude-coverage '**/*.g.dart **/*.gen.dart' --collect-coverage-from=all
 
   native:
+    needs: brick
+
     strategy:
       fail-fast: false
       matrix:
