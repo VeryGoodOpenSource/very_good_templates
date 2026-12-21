@@ -60,6 +60,11 @@ jobs:
       OUTPUT: very_good_flutter_plugin_${{ matrix.platform }}_output
 
     steps:
+      - name: 🪟 Enable Long Paths
+        if: runner.os == 'Windows'
+        working-directory: .
+        run: git config --system core.longpaths true
+
       - name: 📚 Git Checkout
         uses: actions/checkout@v7
 
