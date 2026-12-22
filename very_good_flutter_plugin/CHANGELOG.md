@@ -1,5 +1,18 @@
 # Changelog 
 
+## [1.7.1](https://github.com/VeryGoodOpenSource/very_good_templates/compare/very_good_flutter_plugin-v1.7.0...very_good_flutter_plugin-v1.7.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **very_good_flutter_plugin:** update android toolchain for flutter 3.50 ([#714](https://github.com/VeryGoodOpenSource/very_good_templates/issues/714)) ([a10bf16](https://github.com/VeryGoodOpenSource/very_good_templates/commit/a10bf16a44598ef9dc5b42ed1786d996f68fe432))
+
+
+### Miscellaneous Chores
+
+* tighten template dependencies ([#700](https://github.com/VeryGoodOpenSource/very_good_templates/issues/700)) ([c6a5242](https://github.com/VeryGoodOpenSource/very_good_templates/commit/c6a524210813e827b1c222c19270de11f47500d4))
+* tighten template dependencies ([#713](https://github.com/VeryGoodOpenSource/very_good_templates/issues/713)) ([bda6ad5](https://github.com/VeryGoodOpenSource/very_good_templates/commit/bda6ad5c37ce318cec9c768d0932ee7ceeec2c32))
+
 ## [1.7.0](https://github.com/VeryGoodOpenSource/very_good_templates/compare/very_good_flutter_plugin-v1.6.1...very_good_flutter_plugin-v1.7.0) (2026-12-01)
 
 
