@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/VeryGoodOpenSource/very_good_templates/compare/very_good_app_ui-v0.6.0...very_good_app_ui-v0.6.1) (2026-12-22)
+
+
+### Miscellaneous Chores
+
+* tighten template dependencies ([#700](https://github.com/VeryGoodOpenSource/very_good_templates/issues/700)) ([c6a5242](https://github.com/VeryGoodOpenSource/very_good_templates/commit/c6a524210813e827b1c222c19270de11f47500d4))
+
 ## [0.6.0](https://github.com/VeryGoodOpenSource/very_good_templates/compare/very_good_app_ui-v0.5.1...very_good_app_ui-v0.6.0) (2026-12-01)
 
 
